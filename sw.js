@@ -1,5 +1,5 @@
 /* ምሴተ ዝማሬ — service worker. Bump VERSION whenever you change any file. */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CORE = 'misete-core-' + VERSION;
 const FONTS = 'misete-fonts-v1';
 const SHELL = [
